@@ -1,0 +1,10 @@
+{
+  "name": "ai-tutor",
+  "version": "1.0.0",
+  "description": "中小学AI学习助手",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "dependencies": {}
+}
